@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "V2EX Blocker",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "屏蔽 V2EX 上包含指定关键字或正则的帖子，规则一行一条，可配置多个。",
   "permissions": ["storage"],
   "action": {

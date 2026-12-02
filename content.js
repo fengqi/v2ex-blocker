@@ -52,7 +52,7 @@ function addPlaceholder(cell, title, rule, index) {
   cell.insertAdjacentElement('afterend', ph);
 }
 
-function hideTopics(rules) {
+function hideTopics(rules, showPlaceholder) {
   if (!rules.length) return;
   let hidden = 0;
   // 主题列表条目：首页/各节点页的 .cell.item，标题在 a.topic-link
@@ -65,11 +65,11 @@ function hideTopics(rules) {
 
     cell.style.display = 'none';
     hidden++;
-    addPlaceholder(cell, title, rule, hidden);
+    if (showPlaceholder) addPlaceholder(cell, title, rule, hidden);
     console.info('[V2EX Blocker] 已屏蔽:', title, '规则:', rule.raw);
   }
 }
 
-chrome.storage.sync.get('rules', ({ rules }) => {
-  hideTopics(parseRules(rules));
+chrome.storage.sync.get(['rules', 'showPlaceholder'], ({ rules, showPlaceholder }) => {
+  hideTopics(parseRules(rules), showPlaceholder === true);
 });
