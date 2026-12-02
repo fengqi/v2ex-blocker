@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "V2EX Blocker",
+  "version": "1.0.0",
+  "description": "屏蔽 V2EX 上包含指定关键字或正则的帖子，规则一行一条，可配置多个。",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "V2EX Blocker 设置",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.v2ex.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
