@@ -5,10 +5,10 @@
 | 项目 | 内容 |
 |---|---|
 | 名称 | V2EX Blocker |
-| 版本 | 1.2.0 |
+| 版本 | 1.2.1 |
 | 类别 | 工具（Productivity / Tools） |
 | 语言 | 中文（简体） |
-| 上传包 | dist/v2ex-blocker-v1.2.0.zip |
+| 上传包 | dist/v2ex-blocker-v1.2.1.zip |
 
 ## 简短描述（Short description，132 字符以内）
 
@@ -47,10 +47,10 @@ V2EX Blocker 帮你过滤 V2EX（www.v2ex.com）主题列表中不感兴趣的�
 用于在本地保存用户配置的屏蔽规则（关键字/正则），并借助 Chrome 同步在用户登录的设备间保持规则一致。不用于收集任何用户数据。
 ```
 
-### Host permissions / content_scripts 匹配（https://www.v2ex.com/*）
+### Host permissions / content_scripts 匹配（https://*.v2ex.com/*）
 
 ```
-内容脚本仅注入 www.v2ex.com，用于读取主题列表条目的标题文本并按用户规则隐藏匹配的条目。不修改、不上传页面数据。
+内容脚本仅注入 v2ex.com 及其子域名（如 www、us、global 等镜像站），用于读取主题列表条目的标题文本并按用户规则隐藏匹配的条目。不修改、不上传页面数据。
 ```
 
 ## 隐私政策
